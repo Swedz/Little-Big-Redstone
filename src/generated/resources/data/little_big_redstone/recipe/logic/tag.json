@@ -19,9 +19,9 @@
     }
   },
   "pattern": [
-    "PQG",
+    "QQG",
     "PrR",
-    "PQG"
+    "QQG"
   ],
   "result": {
     "count": 1,

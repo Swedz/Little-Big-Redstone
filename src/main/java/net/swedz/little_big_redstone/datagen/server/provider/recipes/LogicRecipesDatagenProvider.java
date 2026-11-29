@@ -92,9 +92,9 @@ public final class LogicRecipesDatagenProvider extends RecipeProvider
 				output,
 				LBRLogicTypes.TAG,
 				(b) -> b
-						.pattern("PQG")
+						.pattern("QQG")
 						.pattern("PrR")
-						.pattern("PQG")
+						.pattern("QQG")
 		);
 		
 		logicComponent(
