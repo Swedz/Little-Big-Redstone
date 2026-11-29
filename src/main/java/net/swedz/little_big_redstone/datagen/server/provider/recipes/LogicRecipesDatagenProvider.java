@@ -78,9 +78,9 @@ public final class LogicRecipesDatagenProvider extends RecipeProvider
 				.pattern("R  "));
 		
 		logicComponent(LBRLogicTypes.TAG, (b) -> b
-				.pattern("PQG")
+				.pattern("QQG")
 				.pattern("PrR")
-				.pattern("PQG"));
+				.pattern("QQG"));
 		
 		logicComponent(LBRLogicTypes.BATTERY, (b) -> b
 				.pattern("C  ")

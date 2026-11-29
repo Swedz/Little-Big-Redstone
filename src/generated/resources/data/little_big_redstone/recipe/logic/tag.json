@@ -9,9 +9,9 @@
     "r": "little_big_redstone:redstone_bit"
   },
   "pattern": [
-    "PQG",
+    "QQG",
     "PrR",
-    "PQG"
+    "QQG"
   ],
   "result": {
     "id": "little_big_redstone:tag"
