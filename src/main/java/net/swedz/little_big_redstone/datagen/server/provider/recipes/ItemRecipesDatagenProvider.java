@@ -238,7 +238,7 @@ public final class ItemRecipesDatagenProvider extends RecipeProvider
 				.setMaterialCount(TransmuteRecipe.FULL_RANGE_MATERIAL_COUNT)
 				.group("sticky_note_cloning")
 				.unlockedBy("has_sticky_note", this.has(LBRTags.Items.STICKY_NOTES))
-				.save(output, "sticky_note/" + color.getName() + "/cloning");
+				.save(output, LBR.id("sticky_note/" + color.getName() + "/cloning").toString());
 	}
 	
 	private void sealStickyNote(DyeColor color)
@@ -264,7 +264,7 @@ public final class ItemRecipesDatagenProvider extends RecipeProvider
 				)
 				.group("sticky_note_sealing")
 				.unlockedBy("has_sticky_note", this.has(LBRTags.Items.STICKY_NOTES))
-				.save(output, "sticky_note/" + color.getName() + "/sealing");
+				.save(output, LBR.id("sticky_note/" + color.getName() + "/sealing").toString());
 	}
 	
 	@Override
